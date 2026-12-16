@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T00:39:24.777920+00:00",
+  "updated_at": "2026-12-16T01:56:37.685212+00:00",
   "cards": [
     {
       "id": "c1787785650576",
@@ -8,16 +8,12 @@
       "set": "One Piece Japanese Carrying On His Will",
       "grade": "PSA 10",
       "qty": 1,
-      "price": 2614.94,
+      "price": 2508.4,
       "sources": {
-        "pricecharting": 2011.49,
+        "pricecharting": 1929.54,
         "_adjustment_applied": 1.3
       },
       "history": [
-        {
-          "date": "2026-09-15",
-          "price": 3361.25
-        },
         {
           "date": "2026-09-16",
           "price": 3364.75
@@ -373,6 +369,10 @@
         {
           "date": "2026-12-15",
           "price": 2614.94
+        },
+        {
+          "date": "2026-12-16",
+          "price": 2508.4
         }
       ]
     },
@@ -383,16 +383,12 @@
       "set": "One Piece Japanese Romance Dawn",
       "grade": "PSA 10",
       "qty": 2,
-      "price": 877.19,
+      "price": 878.9,
       "sources": {
-        "pricecharting": 674.76,
+        "pricecharting": 676.08,
         "_adjustment_applied": 1.3
       },
       "history": [
-        {
-          "date": "2026-09-15",
-          "price": 1195.06
-        },
         {
           "date": "2026-09-16",
           "price": 1199.17
@@ -748,6 +744,10 @@
         {
           "date": "2026-12-15",
           "price": 877.19
+        },
+        {
+          "date": "2026-12-16",
+          "price": 878.9
         }
       ]
     },
@@ -758,16 +758,12 @@
       "set": "One Piece Japanese Wings Of The Captain One Piece Cards",
       "grade": "PSA 10",
       "qty": 2,
-      "price": 2614.14,
+      "price": 2619.25,
       "sources": {
-        "pricecharting": 2010.88,
+        "pricecharting": 2014.81,
         "_adjustment_applied": 1.3
       },
       "history": [
-        {
-          "date": "2026-09-15",
-          "price": 3376.32
-        },
         {
           "date": "2026-09-16",
           "price": 3379.83
@@ -1123,6 +1119,10 @@
         {
           "date": "2026-12-15",
           "price": 2614.14
+        },
+        {
+          "date": "2026-12-16",
+          "price": 2619.25
         }
       ]
     },
@@ -1133,16 +1133,12 @@
       "set": "One Piece Japanese Promo",
       "grade": "PSA 10",
       "qty": 1,
-      "price": 12557.57,
+      "price": 12582.13,
       "sources": {
-        "pricecharting": 9659.67,
+        "pricecharting": 9678.56,
         "_adjustment_applied": 1.3
       },
       "history": [
-        {
-          "date": "2026-09-15",
-          "price": 16656.56
-        },
         {
           "date": "2026-09-16",
           "price": 16673.88
@@ -1498,6 +1494,10 @@
         {
           "date": "2026-12-15",
           "price": 12557.57
+        },
+        {
+          "date": "2026-12-16",
+          "price": 12582.13
         }
       ]
     },
@@ -1508,16 +1508,12 @@
       "set": "One Piece Japanese Romance Dawn",
       "grade": "PSA 10",
       "qty": 1,
-      "price": 3191.37,
+      "price": 3197.61,
       "sources": {
-        "pricecharting": 2454.9,
+        "pricecharting": 2459.7,
         "_adjustment_applied": 1.3
       },
       "history": [
-        {
-          "date": "2026-09-15",
-          "price": 3482.4
-        },
         {
           "date": "2026-09-16",
           "price": 3486.03
@@ -1873,6 +1869,10 @@
         {
           "date": "2026-12-15",
           "price": 3191.37
+        },
+        {
+          "date": "2026-12-16",
+          "price": 3197.61
         }
       ]
     },
@@ -1883,16 +1883,12 @@
       "set": "Pokemon Japanese Promo",
       "grade": "PSA 8",
       "qty": 1,
-      "price": 840.75,
+      "price": 842.39,
       "sources": {
-        "pricecharting": 646.73,
+        "pricecharting": 647.99,
         "_adjustment_applied": 1.3
       },
       "history": [
-        {
-          "date": "2026-09-15",
-          "price": 865.21
-        },
         {
           "date": "2026-09-16",
           "price": 866.11
@@ -2248,6 +2244,10 @@
         {
           "date": "2026-12-15",
           "price": 840.75
+        },
+        {
+          "date": "2026-12-16",
+          "price": 842.39
         }
       ]
     },
@@ -2258,16 +2258,12 @@
       "set": "One Piece Japanese Emperors In The New World",
       "grade": "PSA 10",
       "qty": 1,
-      "price": 1186.58,
+      "price": 1188.89,
       "sources": {
-        "pricecharting": 912.75,
+        "pricecharting": 914.53,
         "_adjustment_applied": 1.3
       },
       "history": [
-        {
-          "date": "2026-09-15",
-          "price": 1743.69
-        },
         {
           "date": "2026-09-16",
           "price": 1745.51
@@ -2623,6 +2619,10 @@
         {
           "date": "2026-12-15",
           "price": 1186.58
+        },
+        {
+          "date": "2026-12-16",
+          "price": 1188.89
         }
       ]
     },
@@ -2633,16 +2633,12 @@
       "set": "One Piece Japanese Promo",
       "grade": "PSA 10",
       "qty": 1,
-      "price": 1511.07,
+      "price": 1514.02,
       "sources": {
-        "pricecharting": 1162.36,
+        "pricecharting": 1164.63,
         "_adjustment_applied": 1.3
       },
       "history": [
-        {
-          "date": "2026-09-15",
-          "price": 2439.96
-        },
         {
           "date": "2026-09-16",
           "price": 2442.51
@@ -2998,6 +2994,10 @@
         {
           "date": "2026-12-15",
           "price": 1511.07
+        },
+        {
+          "date": "2026-12-16",
+          "price": 1514.02
         }
       ]
     },
@@ -3008,16 +3008,12 @@
       "set": "One Piece Starter Deck 1: Straw Hat Crew",
       "grade": "PSA 10",
       "qty": 1,
-      "price": 3898.56,
+      "price": 3906.18,
       "sources": {
-        "pricecharting": 2998.89,
+        "pricecharting": 3004.75,
         "_adjustment_applied": 1.3
       },
       "history": [
-        {
-          "date": "2026-09-15",
-          "price": 3974.78
-        },
         {
           "date": "2026-09-16",
           "price": 3978.91
@@ -3373,6 +3369,10 @@
         {
           "date": "2026-12-15",
           "price": 3898.56
+        },
+        {
+          "date": "2026-12-16",
+          "price": 3906.18
         }
       ]
     },
@@ -3383,16 +3383,12 @@
       "set": "One Piece Promo",
       "grade": "ungraded",
       "qty": 1,
-      "price": 4110.11,
+      "price": 4118.14,
       "sources": {
-        "pricecharting": 3161.62,
+        "pricecharting": 3167.8,
         "_adjustment_applied": 1.3
       },
       "history": [
-        {
-          "date": "2026-09-15",
-          "price": 4501.77
-        },
         {
           "date": "2026-09-16",
           "price": 4506.45
@@ -3748,6 +3744,10 @@
         {
           "date": "2026-12-15",
           "price": 4110.11
+        },
+        {
+          "date": "2026-12-16",
+          "price": 4118.14
         }
       ]
     },
@@ -3758,16 +3758,12 @@
       "set": "One Piece Japanese Emperors In The New World",
       "grade": "PSA 10",
       "qty": 1,
-      "price": 154.13,
+      "price": 154.43,
       "sources": {
-        "pricecharting": 118.56,
+        "pricecharting": 118.79,
         "_adjustment_applied": 1.3
       },
       "history": [
-        {
-          "date": "2026-09-15",
-          "price": 286.99
-        },
         {
           "date": "2026-09-16",
           "price": 184.2
@@ -4123,6 +4119,10 @@
         {
           "date": "2026-12-15",
           "price": 154.13
+        },
+        {
+          "date": "2026-12-16",
+          "price": 154.43
         }
       ]
     },
@@ -4133,16 +4133,12 @@
       "set": "One Piece Japanese Extra Booster Heroines Edition",
       "grade": "PSA 10",
       "qty": 1,
-      "price": 693.43,
+      "price": 694.79,
       "sources": {
-        "pricecharting": 533.41,
+        "pricecharting": 534.45,
         "_adjustment_applied": 1.3
       },
       "history": [
-        {
-          "date": "2026-09-15",
-          "price": 988.14
-        },
         {
           "date": "2026-09-16",
           "price": 989.17
@@ -4498,6 +4494,10 @@
         {
           "date": "2026-12-15",
           "price": 693.43
+        },
+        {
+          "date": "2026-12-16",
+          "price": 694.79
         }
       ]
     },
@@ -4508,16 +4508,12 @@
       "set": "One Piece Japanese Starter Deck 30: Luffy & Ace",
       "grade": "PSA 10",
       "qty": 1,
-      "price": 342.11,
+      "price": 342.77,
       "sources": {
-        "pricecharting": 263.16,
+        "pricecharting": 263.67,
         "_adjustment_applied": 1.3
       },
       "history": [
-        {
-          "date": "2026-09-15",
-          "price": 537.39
-        },
         {
           "date": "2026-09-16",
           "price": 537.95
@@ -4873,6 +4869,10 @@
         {
           "date": "2026-12-15",
           "price": 342.11
+        },
+        {
+          "date": "2026-12-16",
+          "price": 342.77
         }
       ]
     },
@@ -4883,16 +4883,12 @@
       "set": "One Piece Ultra Deck: The Three Captains",
       "grade": "PSA 10",
       "qty": 1,
-      "price": 2599.04,
+      "price": 2604.12,
       "sources": {
-        "pricecharting": 1999.26,
+        "pricecharting": 2003.17,
         "_adjustment_applied": 1.3
       },
       "history": [
-        {
-          "date": "2026-09-15",
-          "price": 3826.51
-        },
         {
           "date": "2026-09-16",
           "price": 3830.49
@@ -5248,6 +5244,10 @@
         {
           "date": "2026-12-15",
           "price": 2599.04
+        },
+        {
+          "date": "2026-12-16",
+          "price": 2604.12
         }
       ]
     },
@@ -5258,16 +5258,12 @@
       "set": "Pokemon Japanese Promo",
       "grade": "PSA 10",
       "qty": 1,
-      "price": 294.33,
+      "price": 293.44,
       "sources": {
-        "pricecharting": 226.41,
+        "pricecharting": 225.72,
         "_adjustment_applied": 1.3
       },
       "history": [
-        {
-          "date": "2026-09-15",
-          "price": 357.92
-        },
         {
           "date": "2026-09-16",
           "price": 358.28
@@ -5623,6 +5619,10 @@
         {
           "date": "2026-12-15",
           "price": 294.33
+        },
+        {
+          "date": "2026-12-16",
+          "price": 293.44
         }
       ]
     },
@@ -5633,16 +5633,12 @@
       "set": "Pokemon Japanese Promo",
       "grade": "Grade 9.5",
       "qty": 1,
-      "price": 11478.06,
+      "price": 11500.51,
       "sources": {
-        "pricecharting": 8829.28,
+        "pricecharting": 8846.55,
         "_adjustment_applied": 1.3
       },
       "history": [
-        {
-          "date": "2026-09-15",
-          "price": 11593.19
-        },
         {
           "date": "2026-09-16",
           "price": 11605.24
@@ -5998,6 +5994,10 @@
         {
           "date": "2026-12-15",
           "price": 11478.06
+        },
+        {
+          "date": "2026-12-16",
+          "price": 11500.51
         }
       ]
     }
